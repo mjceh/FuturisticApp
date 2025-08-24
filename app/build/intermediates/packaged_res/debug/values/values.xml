@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#00E5FF</color>
+    <color name="background">#F5F7FA</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="error">#FF0000</color>
+    <color name="primary">#6C63FF</color>
+    <color name="primary_dark">#5750CE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#757575</color>
+    <string name="app_name">تطبيق مستقبلي</string>
+    <string name="code_hint">رمز الاشتراك</string>
+    <string name="invalid_code">رمز غير صحيح</string>
+    <string name="login_btn">تسجيل الدخول</string>
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="otp_hint">رمز التحقق</string>
+    <string name="phone_hint">رقم الهاتف</string>
+    <string name="subscription_expired">انتهت صلاحية الاشتراك</string>
+    <string name="support_info">للاستعلام: 0964850485</string>
+    <style name="Theme.FuturisticApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+    </style>
+    <style name="Widget.FuturisticApp.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/primary</item>
+        <item name="hintTextColor">@color/text_secondary</item>
+        <item name="errorTextColor">@color/error</item>
+    </style>
+</resources>

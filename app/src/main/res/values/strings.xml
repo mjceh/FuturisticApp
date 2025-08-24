@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تطبيق مستقبلي</string>
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="phone_hint">رقم الهاتف</string>
+    <string name="otp_hint">رمز التحقق</string>
+    <string name="code_hint">رمز الاشتراك</string>
+    <string name="login_btn">تسجيل الدخول</string>
+    <string name="support_info">للاستعلام: 0964850485</string>
+    <string name="invalid_code">رمز غير صحيح</string>
+    <string name="subscription_expired">انتهت صلاحية الاشتراك</string>
+</resources>

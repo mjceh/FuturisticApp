@@ -1,0 +1,36 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color background
+color divider
+color error
+color primary
+color primary_dark
+color surface
+color text_primary
+color text_secondary
+drawable ic_launcher
+id activateBtn
+id codeInput
+id codeInputLayout
+id descriptionText
+id facebookLoginBtn
+id logo
+id supportText
+id titleText
+id webView
+layout activity_login
+layout activity_main
+layout activity_splash
+mipmap ic_launcher
+string app_name
+string code_hint
+string invalid_code
+string login_btn
+string login_title
+string otp_hint
+string phone_hint
+string subscription_expired
+string support_info
+style Theme.FuturisticApp
+style Widget.FuturisticApp.TextInputLayout
